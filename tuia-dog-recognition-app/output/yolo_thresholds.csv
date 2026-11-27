@@ -1,0 +1,16 @@
+path,kind,threshold,count,expected_dogs
+independent/imagenes/Afghan/1.jpg,clean,0.15,1,1
+independent/imagenes/Afghan/1.jpg,clean,0.25,1,1
+independent/imagenes/Afghan/1.jpg,clean,0.5,1,1
+independent/imagenes/Afghan/2.jpg,clean,0.15,1,1
+independent/imagenes/Afghan/2.jpg,clean,0.25,1,1
+independent/imagenes/Afghan/2.jpg,clean,0.5,1,1
+independent/imagenes/Saint Bernard/694.jpg,multiple,0.15,2,2
+independent/imagenes/Saint Bernard/694.jpg,multiple,0.25,2,2
+independent/imagenes/Saint Bernard/694.jpg,multiple,0.5,2,2
+independent/imagenes/Labrador/328.jpg,complex,0.15,1,1
+independent/imagenes/Labrador/328.jpg,complex,0.25,1,1
+independent/imagenes/Labrador/328.jpg,complex,0.5,1,1
+independent_scenes/chelsea.png,sin_perro,0.15,0,0
+independent_scenes/chelsea.png,sin_perro,0.25,0,0
+independent_scenes/chelsea.png,sin_perro,0.5,0,0

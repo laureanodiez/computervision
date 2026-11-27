@@ -1,0 +1,4 @@
+path,kind,expected_dogs,source_url,license,author
+independent/imagenes/Saint Bernard/694.jpg,multiple,2,https://www.flickr.com/photos/14020964@N02/51321441180,by-nc-nd,lezumbalaberenjena
+independent/imagenes/Labrador/328.jpg,complex,1,https://www.rawpixel.com/image/9656842/labrador-retriever-dog,cc0,
+independent_scenes/chelsea.png,sin_perro,0,https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.chelsea,CC0,Stefan van der Walt

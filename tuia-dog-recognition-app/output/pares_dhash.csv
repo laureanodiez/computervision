@@ -1,0 +1,307 @@
+a,b,valor,metodo,split_a,breed_a,path_a,split_b,breed_b,path_b,mismo_split,misma_raza
+15,8648,0,dhash,train,Afghan,data\dataset\train\Afghan\016.jpg,test,Afghan,data\dataset\test\Afghan\03.jpg,False,True
+21,8649,0,dhash,train,Afghan,data\dataset\train\Afghan\022.jpg,test,Afghan,data\dataset\test\Afghan\04.jpg,False,True
+83,91,0,dhash,train,Afghan,data\dataset\train\Afghan\084.jpg,train,Afghan,data\dataset\train\Afghan\092.jpg,True,True
+110,115,4,dhash,train,African Wild Dog,data\dataset\train\African Wild Dog\006.jpg,train,African Wild Dog,data\dataset\train\African Wild Dog\011.jpg,True,True
+110,7958,4,dhash,train,African Wild Dog,data\dataset\train\African Wild Dog\006.jpg,valid,African Wild Dog,data\dataset\valid\African Wild Dog\03.jpg,False,True
+115,7958,0,dhash,train,African Wild Dog,data\dataset\train\African Wild Dog\011.jpg,valid,African Wild Dog,data\dataset\valid\African Wild Dog\03.jpg,False,True
+215,217,3,dhash,train,Airedale,data\dataset\train\Airedale\002.jpg,train,Airedale,data\dataset\train\Airedale\004.jpg,True,True
+219,242,4,dhash,train,Airedale,data\dataset\train\Airedale\006.jpg,train,Airedale,data\dataset\train\Airedale\029.jpg,True,True
+223,226,0,dhash,train,Airedale,data\dataset\train\Airedale\010.jpg,train,Airedale,data\dataset\train\Airedale\013.jpg,True,True
+223,234,0,dhash,train,Airedale,data\dataset\train\Airedale\010.jpg,train,Airedale,data\dataset\train\Airedale\021.jpg,True,True
+226,234,0,dhash,train,Airedale,data\dataset\train\Airedale\013.jpg,train,Airedale,data\dataset\train\Airedale\021.jpg,True,True
+315,8674,0,dhash,train,Airedale,data\dataset\train\Airedale\102.jpg,test,Airedale,data\dataset\test\Airedale\09.jpg,False,True
+344,395,1,dhash,train,American Hairless,data\dataset\train\American Hairless\14.jpg,train,American Hairless,data\dataset\train\American Hairless\65.jpg,True,True
+392,8682,3,dhash,train,American Hairless,data\dataset\train\American Hairless\62.jpg,test,American Hairless,data\dataset\test\American Hairless\07.jpg,False,True
+430,966,4,dhash,train,American Spaniel,data\dataset\train\American Spaniel\35.jpg,train,Bermaise,data\dataset\train\Bermaise\022.jpg,True,False
+456,4831,0,dhash,train,American Spaniel,data\dataset\train\American Spaniel\61.jpg,train,Irish Spaniel,data\dataset\train\Irish Spaniel\036.jpg,True,False
+463,4900,2,dhash,train,American Spaniel,data\dataset\train\American Spaniel\68.jpg,train,Irish Spaniel,data\dataset\train\Irish Spaniel\105.jpg,True,False
+472,8691,4,dhash,train,American Spaniel,data\dataset\train\American Spaniel\77.jpg,test,American Spaniel,data\dataset\test\American Spaniel\06.jpg,False,True
+563,567,1,dhash,train,Basenji,data\dataset\train\Basenji\79.jpg,train,Basenji,data\dataset\train\Basenji\83.jpg,True,True
+563,569,2,dhash,train,Basenji,data\dataset\train\Basenji\79.jpg,train,Basenji,data\dataset\train\Basenji\85.jpg,True,True
+567,569,1,dhash,train,Basenji,data\dataset\train\Basenji\83.jpg,train,Basenji,data\dataset\train\Basenji\85.jpg,True,True
+577,8698,0,dhash,train,Basenji,data\dataset\train\Basenji\93.jpg,test,Basenji,data\dataset\test\Basenji\03.jpg,False,True
+582,8699,4,dhash,train,Basenji,data\dataset\train\Basenji\98.jpg,test,Basenji,data\dataset\test\Basenji\04.jpg,False,True
+750,775,4,dhash,train,Beagle,data\dataset\train\Beagle\008.jpg,train,Beagle,data\dataset\train\Beagle\033.jpg,True,True
+773,780,3,dhash,train,Beagle,data\dataset\train\Beagle\031.jpg,train,Beagle,data\dataset\train\Beagle\038.jpg,True,True
+773,8016,4,dhash,train,Beagle,data\dataset\train\Beagle\031.jpg,valid,Beagle,data\dataset\valid\Beagle\01.jpg,False,True
+831,8721,2,dhash,train,Beagle,data\dataset\train\Beagle\089.jpg,test,Beagle,data\dataset\test\Beagle\06.jpg,False,True
+837,8723,4,dhash,train,Beagle,data\dataset\train\Beagle\095.jpg,test,Beagle,data\dataset\test\Beagle\08.jpg,False,True
+867,937,4,dhash,train,Bearded Collie,data\dataset\train\Bearded Collie\02.jpg,train,Bearded Collie,data\dataset\train\Bearded Collie\72.jpg,True,True
+880,916,4,dhash,train,Bearded Collie,data\dataset\train\Bearded Collie\15.jpg,train,Bearded Collie,data\dataset\train\Bearded Collie\51.jpg,True,True
+928,8032,2,dhash,train,Bearded Collie,data\dataset\train\Bearded Collie\63.jpg,valid,Bearded Collie,data\dataset\valid\Bearded Collie\07.jpg,False,True
+1092,1133,3,dhash,train,Bichon Frise,data\dataset\train\Bichon Frise\017.jpg,train,Bichon Frise,data\dataset\train\Bichon Frise\058.jpg,True,True
+1096,1163,0,dhash,train,Bichon Frise,data\dataset\train\Bichon Frise\021.jpg,train,Bichon Frise,data\dataset\train\Bichon Frise\088.jpg,True,True
+1103,1159,4,dhash,train,Bichon Frise,data\dataset\train\Bichon Frise\028.jpg,train,Bichon Frise,data\dataset\train\Bichon Frise\084.jpg,True,True
+1116,8754,0,dhash,train,Bichon Frise,data\dataset\train\Bichon Frise\041.jpg,test,Bichon Frise,data\dataset\test\Bichon Frise\09.jpg,False,True
+1141,1147,0,dhash,train,Bichon Frise,data\dataset\train\Bichon Frise\066.jpg,train,Bichon Frise,data\dataset\train\Bichon Frise\072.jpg,True,True
+1141,8046,0,dhash,train,Bichon Frise,data\dataset\train\Bichon Frise\066.jpg,valid,Bichon Frise,data\dataset\valid\Bichon Frise\01.jpg,False,True
+1141,8747,0,dhash,train,Bichon Frise,data\dataset\train\Bichon Frise\066.jpg,test,Bichon Frise,data\dataset\test\Bichon Frise\02.jpg,False,True
+1142,1148,1,dhash,train,Bichon Frise,data\dataset\train\Bichon Frise\067.jpg,train,Bichon Frise,data\dataset\train\Bichon Frise\073.jpg,True,True
+1144,8749,0,dhash,train,Bichon Frise,data\dataset\train\Bichon Frise\069.jpg,test,Bichon Frise,data\dataset\test\Bichon Frise\04.jpg,False,True
+1147,8046,0,dhash,train,Bichon Frise,data\dataset\train\Bichon Frise\072.jpg,valid,Bichon Frise,data\dataset\valid\Bichon Frise\01.jpg,False,True
+1147,8747,0,dhash,train,Bichon Frise,data\dataset\train\Bichon Frise\072.jpg,test,Bichon Frise,data\dataset\test\Bichon Frise\02.jpg,False,True
+1150,8055,3,dhash,train,Bichon Frise,data\dataset\train\Bichon Frise\075.jpg,valid,Bichon Frise,data\dataset\valid\Bichon Frise\10.jpg,False,True
+1150,8751,2,dhash,train,Bichon Frise,data\dataset\train\Bichon Frise\075.jpg,test,Bichon Frise,data\dataset\test\Bichon Frise\06.jpg,False,True
+1158,1173,1,dhash,train,Bichon Frise,data\dataset\train\Bichon Frise\083.jpg,train,Bichon Frise,data\dataset\train\Bichon Frise\098.jpg,True,True
+1376,1387,1,dhash,train,Bloodhound,data\dataset\train\Bloodhound\083.jpg,train,Bloodhound,data\dataset\train\Bloodhound\094.jpg,True,True
+1537,1541,1,dhash,train,Bluetick,data\dataset\train\Bluetick\097.jpg,train,Bluetick,data\dataset\train\Bluetick\101.jpg,True,True
+1548,8787,0,dhash,train,Border Collie,data\dataset\train\Border Collie\001.jpg,test,Border Collie,data\dataset\test\Border Collie\02.jpg,False,True
+1551,8788,0,dhash,train,Border Collie,data\dataset\train\Border Collie\004.jpg,test,Border Collie,data\dataset\test\Border Collie\03.jpg,False,True
+1564,8791,0,dhash,train,Border Collie,data\dataset\train\Border Collie\017.jpg,test,Border Collie,data\dataset\test\Border Collie\06.jpg,False,True
+1580,8090,0,dhash,train,Border Collie,data\dataset\train\Border Collie\033.jpg,valid,Border Collie,data\dataset\valid\Border Collie\05.jpg,False,True
+1675,1755,3,dhash,train,Borzoi,data\dataset\train\Borzoi\016.jpg,train,Borzoi,data\dataset\train\Borzoi\096.jpg,True,True
+1798,2315,4,dhash,train,Boston Terrier,data\dataset\train\Boston Terrier\29.jpg,train,Bulldog,data\dataset\train\Bulldog\104.jpg,True,False
+1863,1882,0,dhash,train,Boxer,data\dataset\train\Boxer\015.jpg,train,Boxer,data\dataset\train\Boxer\034.jpg,True,True
+1863,1952,0,dhash,train,Boxer,data\dataset\train\Boxer\015.jpg,train,Boxer,data\dataset\train\Boxer\104.jpg,True,True
+1863,1969,0,dhash,train,Boxer,data\dataset\train\Boxer\015.jpg,train,Boxer,data\dataset\train\Boxer\121.jpg,True,True
+1867,1885,1,dhash,train,Boxer,data\dataset\train\Boxer\019.jpg,train,Boxer,data\dataset\train\Boxer\037.jpg,True,True
+1870,8119,4,dhash,train,Boxer,data\dataset\train\Boxer\022.jpg,valid,Boxer,data\dataset\valid\Boxer\04.jpg,False,True
+1881,1931,0,dhash,train,Boxer,data\dataset\train\Boxer\033.jpg,train,Boxer,data\dataset\train\Boxer\083.jpg,True,True
+1881,1970,0,dhash,train,Boxer,data\dataset\train\Boxer\033.jpg,train,Boxer,data\dataset\train\Boxer\122.jpg,True,True
+1882,1952,0,dhash,train,Boxer,data\dataset\train\Boxer\034.jpg,train,Boxer,data\dataset\train\Boxer\104.jpg,True,True
+1882,1969,0,dhash,train,Boxer,data\dataset\train\Boxer\034.jpg,train,Boxer,data\dataset\train\Boxer\121.jpg,True,True
+1925,1945,3,dhash,train,Boxer,data\dataset\train\Boxer\077.jpg,train,Boxer,data\dataset\train\Boxer\097.jpg,True,True
+1926,8816,0,dhash,train,Boxer,data\dataset\train\Boxer\078.jpg,test,Boxer,data\dataset\test\Boxer\01.jpg,False,True
+1931,1970,0,dhash,train,Boxer,data\dataset\train\Boxer\083.jpg,train,Boxer,data\dataset\train\Boxer\122.jpg,True,True
+1952,1969,0,dhash,train,Boxer,data\dataset\train\Boxer\104.jpg,train,Boxer,data\dataset\train\Boxer\121.jpg,True,True
+1986,1992,0,dhash,train,Bull Mastiff,data\dataset\train\Bull Mastiff\004.jpg,train,Bull Mastiff,data\dataset\train\Bull Mastiff\010.jpg,True,True
+1986,2029,0,dhash,train,Bull Mastiff,data\dataset\train\Bull Mastiff\004.jpg,train,Bull Mastiff,data\dataset\train\Bull Mastiff\047.jpg,True,True
+1992,2029,0,dhash,train,Bull Mastiff,data\dataset\train\Bull Mastiff\010.jpg,train,Bull Mastiff,data\dataset\train\Bull Mastiff\047.jpg,True,True
+2008,2026,3,dhash,train,Bull Mastiff,data\dataset\train\Bull Mastiff\026.jpg,train,Bull Mastiff,data\dataset\train\Bull Mastiff\044.jpg,True,True
+2010,2019,0,dhash,train,Bull Mastiff,data\dataset\train\Bull Mastiff\028.jpg,train,Bull Mastiff,data\dataset\train\Bull Mastiff\037.jpg,True,True
+2013,2018,0,dhash,train,Bull Mastiff,data\dataset\train\Bull Mastiff\031.jpg,train,Bull Mastiff,data\dataset\train\Bull Mastiff\036.jpg,True,True
+2013,8831,0,dhash,train,Bull Mastiff,data\dataset\train\Bull Mastiff\031.jpg,test,Bull Mastiff,data\dataset\test\Bull Mastiff\06.jpg,False,True
+2017,2024,0,dhash,train,Bull Mastiff,data\dataset\train\Bull Mastiff\035.jpg,train,Bull Mastiff,data\dataset\train\Bull Mastiff\042.jpg,True,True
+2018,8831,0,dhash,train,Bull Mastiff,data\dataset\train\Bull Mastiff\036.jpg,test,Bull Mastiff,data\dataset\test\Bull Mastiff\06.jpg,False,True
+2021,2028,0,dhash,train,Bull Mastiff,data\dataset\train\Bull Mastiff\039.jpg,train,Bull Mastiff,data\dataset\train\Bull Mastiff\046.jpg,True,True
+2204,2208,1,dhash,train,Bull Terrier,data\dataset\train\Bull Terrier\094.jpg,train,Bull Terrier,data\dataset\train\Bull Terrier\098.jpg,True,True
+2239,8147,1,dhash,train,Bulldog,data\dataset\train\Bulldog\028.jpg,valid,Bulldog,data\dataset\valid\Bulldog\02.jpg,False,True
+2239,8155,2,dhash,train,Bulldog,data\dataset\train\Bulldog\028.jpg,valid,Bulldog,data\dataset\valid\Bulldog\10.jpg,False,True
+2240,2253,0,dhash,train,Bulldog,data\dataset\train\Bulldog\029.jpg,train,Bulldog,data\dataset\train\Bulldog\042.jpg,True,True
+2241,2244,0,dhash,train,Bulldog,data\dataset\train\Bulldog\030.jpg,train,Bulldog,data\dataset\train\Bulldog\033.jpg,True,True
+2301,8854,0,dhash,train,Bulldog,data\dataset\train\Bulldog\090.jpg,test,Bulldog,data\dataset\test\Bulldog\09.jpg,False,True
+2413,2438,1,dhash,train,Cairn,data\dataset\train\Cairn\077.jpg,train,Cairn,data\dataset\train\Cairn\102.jpg,True,True
+2419,2423,1,dhash,train,Cairn,data\dataset\train\Cairn\083.jpg,train,Cairn,data\dataset\train\Cairn\087.jpg,True,True
+2452,8869,0,dhash,train,Chihuahua,data\dataset\train\Chihuahua\005.jpg,test,Chihuahua,data\dataset\test\Chihuahua\04.jpg,False,True
+2484,2528,1,dhash,train,Chihuahua,data\dataset\train\Chihuahua\037.jpg,train,Chihuahua,data\dataset\train\Chihuahua\081.jpg,True,True
+2493,2537,1,dhash,train,Chihuahua,data\dataset\train\Chihuahua\046.jpg,train,Chihuahua,data\dataset\train\Chihuahua\090.jpg,True,True
+2518,2527,3,dhash,train,Chihuahua,data\dataset\train\Chihuahua\071.jpg,train,Chihuahua,data\dataset\train\Chihuahua\080.jpg,True,True
+2527,2552,3,dhash,train,Chihuahua,data\dataset\train\Chihuahua\080.jpg,train,Chihuahua,data\dataset\train\Chihuahua\105.jpg,True,True
+2536,8170,1,dhash,train,Chihuahua,data\dataset\train\Chihuahua\089.jpg,valid,Chihuahua,data\dataset\valid\Chihuahua\05.jpg,False,True
+2595,8180,0,dhash,train,Chinese Crested,data\dataset\train\Chinese Crested\040.jpg,valid,Chinese Crested,data\dataset\valid\Chinese Crested\05.jpg,False,True
+2596,8181,0,dhash,train,Chinese Crested,data\dataset\train\Chinese Crested\041.jpg,valid,Chinese Crested,data\dataset\valid\Chinese Crested\06.jpg,False,True
+2597,8182,0,dhash,train,Chinese Crested,data\dataset\train\Chinese Crested\042.jpg,valid,Chinese Crested,data\dataset\valid\Chinese Crested\07.jpg,False,True
+2598,8183,0,dhash,train,Chinese Crested,data\dataset\train\Chinese Crested\043.jpg,valid,Chinese Crested,data\dataset\valid\Chinese Crested\08.jpg,False,True
+2605,8184,0,dhash,train,Chinese Crested,data\dataset\train\Chinese Crested\050.jpg,valid,Chinese Crested,data\dataset\valid\Chinese Crested\09.jpg,False,True
+2618,8185,0,dhash,train,Chinese Crested,data\dataset\train\Chinese Crested\063.jpg,valid,Chinese Crested,data\dataset\valid\Chinese Crested\10.jpg,False,True
+2760,2783,4,dhash,train,Chow,data\dataset\train\Chow\087.jpg,train,Chow,data\dataset\train\Chow\110.jpg,True,True
+2789,8197,1,dhash,train,Clumber,data\dataset\train\Clumber\006.jpg,valid,Clumber,data\dataset\valid\Clumber\02.jpg,False,True
+2789,8199,2,dhash,train,Clumber,data\dataset\train\Clumber\006.jpg,valid,Clumber,data\dataset\valid\Clumber\04.jpg,False,True
+2791,2801,0,dhash,train,Clumber,data\dataset\train\Clumber\008.jpg,train,Clumber,data\dataset\train\Clumber\018.jpg,True,True
+2791,2822,0,dhash,train,Clumber,data\dataset\train\Clumber\008.jpg,train,Clumber,data\dataset\train\Clumber\039.jpg,True,True
+2801,2822,0,dhash,train,Clumber,data\dataset\train\Clumber\018.jpg,train,Clumber,data\dataset\train\Clumber\039.jpg,True,True
+2802,2830,0,dhash,train,Clumber,data\dataset\train\Clumber\019.jpg,train,Clumber,data\dataset\train\Clumber\047.jpg,True,True
+2859,8903,1,dhash,train,Clumber,data\dataset\train\Clumber\076.jpg,test,Clumber,data\dataset\test\Clumber\08.jpg,False,True
+2909,2923,1,dhash,train,Cockapoo,data\dataset\train\Cockapoo\005.jpg,train,Cockapoo,data\dataset\train\Cockapoo\019.jpg,True,True
+2910,8210,2,dhash,train,Cockapoo,data\dataset\train\Cockapoo\006.jpg,valid,Cockapoo,data\dataset\valid\Cockapoo\05.jpg,False,True
+2918,4872,4,dhash,train,Cockapoo,data\dataset\train\Cockapoo\014.jpg,train,Irish Spaniel,data\dataset\train\Irish Spaniel\077.jpg,True,False
+2920,3000,0,dhash,train,Cockapoo,data\dataset\train\Cockapoo\016.jpg,train,Cockapoo,data\dataset\train\Cockapoo\096.jpg,True,True
+2937,2977,0,dhash,train,Cockapoo,data\dataset\train\Cockapoo\033.jpg,train,Cockapoo,data\dataset\train\Cockapoo\073.jpg,True,True
+2939,2942,2,dhash,train,Cockapoo,data\dataset\train\Cockapoo\035.jpg,train,Cockapoo,data\dataset\train\Cockapoo\038.jpg,True,True
+2945,5265,4,dhash,train,Cockapoo,data\dataset\train\Cockapoo\041.jpg,train,Labradoodle,data\dataset\train\Labradoodle\030.jpg,True,False
+2997,3032,0,dhash,train,Cockapoo,data\dataset\train\Cockapoo\093.jpg,train,Cockapoo,data\dataset\train\Cockapoo\128.jpg,True,True
+2999,8215,3,dhash,train,Cockapoo,data\dataset\train\Cockapoo\095.jpg,valid,Cockapoo,data\dataset\valid\Cockapoo\10.jpg,False,True
+3003,3012,0,dhash,train,Cockapoo,data\dataset\train\Cockapoo\099.jpg,train,Cockapoo,data\dataset\train\Cockapoo\108.jpg,True,True
+3015,3017,0,dhash,train,Cockapoo,data\dataset\train\Cockapoo\111.jpg,train,Cockapoo,data\dataset\train\Cockapoo\113.jpg,True,True
+3052,3080,0,dhash,train,Cocker,data\dataset\train\Cocker\019.jpg,train,Cocker,data\dataset\train\Cocker\047.jpg,True,True
+3059,3086,2,dhash,train,Cocker,data\dataset\train\Cocker\026.jpg,train,Cocker,data\dataset\train\Cocker\053.jpg,True,True
+3236,3250,1,dhash,train,Collie,data\dataset\train\Collie\073.jpg,train,Collie,data\dataset\train\Collie\087.jpg,True,True
+3267,3277,0,dhash,train,Collie,data\dataset\train\Collie\104.jpg,train,Collie,data\dataset\train\Collie\114.jpg,True,True
+3280,3286,2,dhash,train,Corgi,data\dataset\train\Corgi\003.jpg,train,Corgi,data\dataset\train\Corgi\009.jpg,True,True
+3323,3325,2,dhash,train,Corgi,data\dataset\train\Corgi\046.jpg,train,Corgi,data\dataset\train\Corgi\048.jpg,True,True
+3329,3340,3,dhash,train,Corgi,data\dataset\train\Corgi\052.jpg,train,Corgi,data\dataset\train\Corgi\063.jpg,True,True
+3341,3383,2,dhash,train,Corgi,data\dataset\train\Corgi\064.jpg,train,Corgi,data\dataset\train\Corgi\106.jpg,True,True
+3348,3357,1,dhash,train,Corgi,data\dataset\train\Corgi\071.jpg,train,Corgi,data\dataset\train\Corgi\080.jpg,True,True
+3573,8271,0,dhash,train,Dhole,data\dataset\train\Dhole\012.jpg,valid,Dhole,data\dataset\valid\Dhole\06.jpg,False,True
+3575,3665,0,dhash,train,Dhole,data\dataset\train\Dhole\014.jpg,train,Dhole,data\dataset\train\Dhole\104.jpg,True,True
+3575,8266,1,dhash,train,Dhole,data\dataset\train\Dhole\014.jpg,valid,Dhole,data\dataset\valid\Dhole\01.jpg,False,True
+3661,3662,1,dhash,train,Dhole,data\dataset\train\Dhole\100.jpg,train,Dhole,data\dataset\train\Dhole\101.jpg,True,True
+3661,3672,0,dhash,train,Dhole,data\dataset\train\Dhole\100.jpg,train,Dhole,data\dataset\train\Dhole\111.jpg,True,True
+3661,8274,0,dhash,train,Dhole,data\dataset\train\Dhole\100.jpg,valid,Dhole,data\dataset\valid\Dhole\09.jpg,False,True
+3662,3672,1,dhash,train,Dhole,data\dataset\train\Dhole\101.jpg,train,Dhole,data\dataset\train\Dhole\111.jpg,True,True
+3662,8274,1,dhash,train,Dhole,data\dataset\train\Dhole\101.jpg,valid,Dhole,data\dataset\valid\Dhole\09.jpg,False,True
+3664,3680,1,dhash,train,Dhole,data\dataset\train\Dhole\103.jpg,train,Dhole,data\dataset\train\Dhole\119.jpg,True,True
+3665,8266,1,dhash,train,Dhole,data\dataset\train\Dhole\104.jpg,valid,Dhole,data\dataset\valid\Dhole\01.jpg,False,True
+3670,8969,2,dhash,train,Dhole,data\dataset\train\Dhole\109.jpg,test,Dhole,data\dataset\test\Dhole\04.jpg,False,True
+3672,8274,0,dhash,train,Dhole,data\dataset\train\Dhole\111.jpg,valid,Dhole,data\dataset\valid\Dhole\09.jpg,False,True
+3674,8273,2,dhash,train,Dhole,data\dataset\train\Dhole\113.jpg,valid,Dhole,data\dataset\valid\Dhole\08.jpg,False,True
+3684,3721,1,dhash,train,Dingo,data\dataset\train\Dingo\001.jpg,train,Dingo,data\dataset\train\Dingo\038.jpg,True,True
+3706,3711,0,dhash,train,Dingo,data\dataset\train\Dingo\023.jpg,train,Dingo,data\dataset\train\Dingo\028.jpg,True,True
+3757,8280,0,dhash,train,Dingo,data\dataset\train\Dingo\074.jpg,valid,Dingo,data\dataset\valid\Dingo\05.jpg,False,True
+3818,3855,0,dhash,train,Doberman,data\dataset\train\Doberman\006.jpg,train,Doberman,data\dataset\train\Doberman\043.jpg,True,True
+3821,3845,0,dhash,train,Doberman,data\dataset\train\Doberman\009.jpg,train,Doberman,data\dataset\train\Doberman\033.jpg,True,True
+3823,3853,0,dhash,train,Doberman,data\dataset\train\Doberman\011.jpg,train,Doberman,data\dataset\train\Doberman\041.jpg,True,True
+3838,3885,1,dhash,train,Doberman,data\dataset\train\Doberman\026.jpg,train,Doberman,data\dataset\train\Doberman\073.jpg,True,True
+3896,8287,0,dhash,train,Doberman,data\dataset\train\Doberman\084.jpg,valid,Doberman,data\dataset\valid\Doberman\02.jpg,False,True
+3896,8987,0,dhash,train,Doberman,data\dataset\train\Doberman\084.jpg,test,Doberman,data\dataset\test\Doberman\02.jpg,False,True
+4011,4029,2,dhash,train,Elk Hound,data\dataset\train\Elk Hound\079.jpg,train,Elk Hound,data\dataset\train\Elk Hound\097.jpg,True,True
+4135,4143,0,dhash,train,German Sheperd,data\dataset\train\German Sheperd\010.jpg,train,German Sheperd,data\dataset\train\German Sheperd\018.jpg,True,True
+4480,9045,0,dhash,train,Great Dane,data\dataset\train\Great Dane\119.jpg,test,Great Dane,data\dataset\test\Great Dane\10.jpg,False,True
+4511,4547,1,dhash,train,Great Perenees,data\dataset\train\Great Perenees\27.jpg,train,Great Perenees,data\dataset\train\Great Perenees\63.jpg,True,True
+4622,9059,4,dhash,train,Greyhound,data\dataset\train\Greyhound\055.jpg,test,Greyhound,data\dataset\test\Greyhound\04.jpg,False,True
+4638,9060,0,dhash,train,Greyhound,data\dataset\train\Greyhound\071.jpg,test,Greyhound,data\dataset\test\Greyhound\05.jpg,False,True
+4663,9063,0,dhash,train,Greyhound,data\dataset\train\Greyhound\096.jpg,test,Greyhound,data\dataset\test\Greyhound\08.jpg,False,True
+4707,8367,0,dhash,train,Groenendael,data\dataset\train\Groenendael\031.jpg,valid,Groenendael,data\dataset\valid\Groenendael\02.jpg,False,True
+4718,9068,0,dhash,train,Groenendael,data\dataset\train\Groenendael\042.jpg,test,Groenendael,data\dataset\test\Groenendael\03.jpg,False,True
+4752,4760,3,dhash,train,Groenendael,data\dataset\train\Groenendael\076.jpg,train,Groenendael,data\dataset\train\Groenendael\084.jpg,True,True
+4752,4794,3,dhash,train,Groenendael,data\dataset\train\Groenendael\076.jpg,train,Groenendael,data\dataset\train\Groenendael\118.jpg,True,True
+4760,4794,2,dhash,train,Groenendael,data\dataset\train\Groenendael\084.jpg,train,Groenendael,data\dataset\train\Groenendael\118.jpg,True,True
+4762,4795,2,dhash,train,Groenendael,data\dataset\train\Groenendael\086.jpg,train,Groenendael,data\dataset\train\Groenendael\119.jpg,True,True
+4763,4775,4,dhash,train,Groenendael,data\dataset\train\Groenendael\087.jpg,train,Groenendael,data\dataset\train\Groenendael\099.jpg,True,True
+4783,4789,0,dhash,train,Groenendael,data\dataset\train\Groenendael\107.jpg,train,Groenendael,data\dataset\train\Groenendael\113.jpg,True,True
+4800,4839,3,dhash,train,Irish Spaniel,data\dataset\train\Irish Spaniel\005.jpg,train,Irish Spaniel,data\dataset\train\Irish Spaniel\044.jpg,True,True
+4817,4858,2,dhash,train,Irish Spaniel,data\dataset\train\Irish Spaniel\022.jpg,train,Irish Spaniel,data\dataset\train\Irish Spaniel\063.jpg,True,True
+4874,8381,4,dhash,train,Irish Spaniel,data\dataset\train\Irish Spaniel\079.jpg,valid,Irish Spaniel,data\dataset\valid\Irish Spaniel\06.jpg,False,True
+4902,4908,3,dhash,train,Irish Spaniel,data\dataset\train\Irish Spaniel\107.jpg,train,Irish Spaniel,data\dataset\train\Irish Spaniel\113.jpg,True,True
+4905,8382,4,dhash,train,Irish Spaniel,data\dataset\train\Irish Spaniel\110.jpg,valid,Irish Spaniel,data\dataset\valid\Irish Spaniel\07.jpg,False,True
+5058,5061,2,dhash,train,Japanese Spaniel,data\dataset\train\Japanese Spaniel\052.jpg,train,Japanese Spaniel,data\dataset\train\Japanese Spaniel\055.jpg,True,True
+5193,5198,3,dhash,train,Komondor,data\dataset\train\Komondor\063.jpg,train,Komondor,data\dataset\train\Komondor\068.jpg,True,True
+5206,5208,3,dhash,train,Komondor,data\dataset\train\Komondor\076.jpg,train,Komondor,data\dataset\train\Komondor\078.jpg,True,True
+5207,5211,1,dhash,train,Komondor,data\dataset\train\Komondor\077.jpg,train,Komondor,data\dataset\train\Komondor\081.jpg,True,True
+5207,5217,1,dhash,train,Komondor,data\dataset\train\Komondor\077.jpg,train,Komondor,data\dataset\train\Komondor\087.jpg,True,True
+5207,5232,0,dhash,train,Komondor,data\dataset\train\Komondor\077.jpg,train,Komondor,data\dataset\train\Komondor\102.jpg,True,True
+5210,5231,3,dhash,train,Komondor,data\dataset\train\Komondor\080.jpg,train,Komondor,data\dataset\train\Komondor\101.jpg,True,True
+5211,5217,0,dhash,train,Komondor,data\dataset\train\Komondor\081.jpg,train,Komondor,data\dataset\train\Komondor\087.jpg,True,True
+5211,5232,1,dhash,train,Komondor,data\dataset\train\Komondor\081.jpg,train,Komondor,data\dataset\train\Komondor\102.jpg,True,True
+5217,5232,1,dhash,train,Komondor,data\dataset\train\Komondor\087.jpg,train,Komondor,data\dataset\train\Komondor\102.jpg,True,True
+5238,5271,1,dhash,train,Labradoodle,data\dataset\train\Labradoodle\003.jpg,train,Labradoodle,data\dataset\train\Labradoodle\036.jpg,True,True
+5242,8416,0,dhash,train,Labradoodle,data\dataset\train\Labradoodle\007.jpg,valid,Labradoodle,data\dataset\valid\Labradoodle\01.jpg,False,True
+5244,5274,4,dhash,train,Labradoodle,data\dataset\train\Labradoodle\009.jpg,train,Labradoodle,data\dataset\train\Labradoodle\039.jpg,True,True
+5245,8417,0,dhash,train,Labradoodle,data\dataset\train\Labradoodle\010.jpg,valid,Labradoodle,data\dataset\valid\Labradoodle\02.jpg,False,True
+5248,8418,0,dhash,train,Labradoodle,data\dataset\train\Labradoodle\013.jpg,valid,Labradoodle,data\dataset\valid\Labradoodle\03.jpg,False,True
+5251,8419,0,dhash,train,Labradoodle,data\dataset\train\Labradoodle\016.jpg,valid,Labradoodle,data\dataset\valid\Labradoodle\04.jpg,False,True
+5253,8420,0,dhash,train,Labradoodle,data\dataset\train\Labradoodle\018.jpg,valid,Labradoodle,data\dataset\valid\Labradoodle\05.jpg,False,True
+5254,8422,0,dhash,train,Labradoodle,data\dataset\train\Labradoodle\019.jpg,valid,Labradoodle,data\dataset\valid\Labradoodle\07.jpg,False,True
+5255,8423,0,dhash,train,Labradoodle,data\dataset\train\Labradoodle\020.jpg,valid,Labradoodle,data\dataset\valid\Labradoodle\08.jpg,False,True
+5259,8424,0,dhash,train,Labradoodle,data\dataset\train\Labradoodle\024.jpg,valid,Labradoodle,data\dataset\valid\Labradoodle\09.jpg,False,True
+5260,8425,0,dhash,train,Labradoodle,data\dataset\train\Labradoodle\025.jpg,valid,Labradoodle,data\dataset\valid\Labradoodle\10.jpg,False,True
+5297,5311,4,dhash,train,Labradoodle,data\dataset\train\Labradoodle\062.jpg,train,Labradoodle,data\dataset\train\Labradoodle\076.jpg,True,True
+5381,9126,0,dhash,train,Labrador,data\dataset\train\Labrador\037.jpg,test,Labrador,data\dataset\test\Labrador\01.jpg,False,True
+5427,5490,2,dhash,train,Labrador,data\dataset\train\Labrador\083.jpg,train,Labrador,data\dataset\train\Labrador\146.jpg,True,True
+5428,5456,0,dhash,train,Labrador,data\dataset\train\Labrador\084.jpg,train,Labrador,data\dataset\train\Labrador\112.jpg,True,True
+5438,5447,0,dhash,train,Labrador,data\dataset\train\Labrador\094.jpg,train,Labrador,data\dataset\train\Labrador\103.jpg,True,True
+5443,5452,1,dhash,train,Labrador,data\dataset\train\Labrador\099.jpg,train,Labrador,data\dataset\train\Labrador\108.jpg,True,True
+5508,5524,3,dhash,train,Lhasa,data\dataset\train\Lhasa\003.jpg,train,Lhasa,data\dataset\train\Lhasa\019.jpg,True,True
+5528,5550,0,dhash,train,Lhasa,data\dataset\train\Lhasa\023.jpg,train,Lhasa,data\dataset\train\Lhasa\045.jpg,True,True
+5530,8444,2,dhash,train,Lhasa,data\dataset\train\Lhasa\025.jpg,valid,Lhasa,data\dataset\valid\Lhasa\09.jpg,False,True
+5536,5540,2,dhash,train,Lhasa,data\dataset\train\Lhasa\031.jpg,train,Lhasa,data\dataset\train\Lhasa\035.jpg,True,True
+5542,5575,0,dhash,train,Lhasa,data\dataset\train\Lhasa\037.jpg,train,Lhasa,data\dataset\train\Lhasa\070.jpg,True,True
+5545,5581,2,dhash,train,Lhasa,data\dataset\train\Lhasa\040.jpg,train,Lhasa,data\dataset\train\Lhasa\076.jpg,True,True
+5547,5577,4,dhash,train,Lhasa,data\dataset\train\Lhasa\042.jpg,train,Lhasa,data\dataset\train\Lhasa\072.jpg,True,True
+5580,5596,4,dhash,train,Lhasa,data\dataset\train\Lhasa\075.jpg,train,Lhasa,data\dataset\train\Lhasa\091.jpg,True,True
+5606,5607,0,dhash,train,Lhasa,data\dataset\train\Lhasa\101.jpg,train,Lhasa,data\dataset\train\Lhasa\102.jpg,True,True
+5621,5622,0,dhash,train,Lhasa,data\dataset\train\Lhasa\116.jpg,train,Lhasa,data\dataset\train\Lhasa\117.jpg,True,True
+5621,9136,0,dhash,train,Lhasa,data\dataset\train\Lhasa\116.jpg,test,Lhasa,data\dataset\test\Lhasa\01.jpg,False,True
+5622,9136,0,dhash,train,Lhasa,data\dataset\train\Lhasa\117.jpg,test,Lhasa,data\dataset\test\Lhasa\01.jpg,False,True
+5628,5629,0,dhash,train,Lhasa,data\dataset\train\Lhasa\123.jpg,train,Lhasa,data\dataset\train\Lhasa\124.jpg,True,True
+5628,9137,0,dhash,train,Lhasa,data\dataset\train\Lhasa\123.jpg,test,Lhasa,data\dataset\test\Lhasa\02.jpg,False,True
+5629,9137,0,dhash,train,Lhasa,data\dataset\train\Lhasa\124.jpg,test,Lhasa,data\dataset\test\Lhasa\02.jpg,False,True
+5631,5632,0,dhash,train,Lhasa,data\dataset\train\Lhasa\126.jpg,train,Lhasa,data\dataset\train\Lhasa\127.jpg,True,True
+5643,9138,0,dhash,train,Lhasa,data\dataset\train\Lhasa\138.jpg,test,Lhasa,data\dataset\test\Lhasa\03.jpg,False,True
+5645,5646,0,dhash,train,Lhasa,data\dataset\train\Lhasa\140.jpg,train,Lhasa,data\dataset\train\Lhasa\141.jpg,True,True
+5649,5650,0,dhash,train,Lhasa,data\dataset\train\Lhasa\144.jpg,train,Lhasa,data\dataset\train\Lhasa\145.jpg,True,True
+5651,5652,0,dhash,train,Lhasa,data\dataset\train\Lhasa\146.jpg,train,Lhasa,data\dataset\train\Lhasa\147.jpg,True,True
+5657,9139,0,dhash,train,Lhasa,data\dataset\train\Lhasa\152.jpg,test,Lhasa,data\dataset\test\Lhasa\04.jpg,False,True
+5661,9141,0,dhash,train,Lhasa,data\dataset\train\Lhasa\156.jpg,test,Lhasa,data\dataset\test\Lhasa\06.jpg,False,True
+5662,5663,0,dhash,train,Lhasa,data\dataset\train\Lhasa\157.jpg,train,Lhasa,data\dataset\train\Lhasa\158.jpg,True,True
+5662,9142,0,dhash,train,Lhasa,data\dataset\train\Lhasa\157.jpg,test,Lhasa,data\dataset\test\Lhasa\07.jpg,False,True
+5663,9142,0,dhash,train,Lhasa,data\dataset\train\Lhasa\158.jpg,test,Lhasa,data\dataset\test\Lhasa\07.jpg,False,True
+5664,9143,0,dhash,train,Lhasa,data\dataset\train\Lhasa\159.jpg,test,Lhasa,data\dataset\test\Lhasa\08.jpg,False,True
+5665,9144,0,dhash,train,Lhasa,data\dataset\train\Lhasa\160.jpg,test,Lhasa,data\dataset\test\Lhasa\09.jpg,False,True
+5669,5670,0,dhash,train,Lhasa,data\dataset\train\Lhasa\164.jpg,train,Lhasa,data\dataset\train\Lhasa\165.jpg,True,True
+5679,5680,0,dhash,train,Lhasa,data\dataset\train\Lhasa\174.jpg,train,Lhasa,data\dataset\train\Lhasa\175.jpg,True,True
+5679,9145,0,dhash,train,Lhasa,data\dataset\train\Lhasa\174.jpg,test,Lhasa,data\dataset\test\Lhasa\10.jpg,False,True
+5680,9145,0,dhash,train,Lhasa,data\dataset\train\Lhasa\175.jpg,test,Lhasa,data\dataset\test\Lhasa\10.jpg,False,True
+5728,5783,1,dhash,train,Malinois,data\dataset\train\Malinois\036.jpg,train,Malinois,data\dataset\train\Malinois\091.jpg,True,True
+5801,5806,3,dhash,train,Maltese,data\dataset\train\Maltese\001.jpg,train,Maltese,data\dataset\train\Maltese\006.jpg,True,True
+5838,5845,3,dhash,train,Maltese,data\dataset\train\Maltese\038.jpg,train,Maltese,data\dataset\train\Maltese\045.jpg,True,True
+5843,5846,4,dhash,train,Maltese,data\dataset\train\Maltese\043.jpg,train,Maltese,data\dataset\train\Maltese\046.jpg,True,True
+5847,9165,0,dhash,train,Maltese,data\dataset\train\Maltese\047.jpg,test,Maltese,data\dataset\test\Maltese\10.jpg,False,True
+6022,9171,1,dhash,train,Mex Hairless,data\dataset\train\Mex Hairless\93.jpg,test,Mex Hairless,data\dataset\test\Mex Hairless\06.jpg,False,True
+6197,6209,4,dhash,train,Pekinese,data\dataset\train\Pekinese\091.jpg,train,Pekinese,data\dataset\train\Pekinese\103.jpg,True,True
+6245,6311,1,dhash,train,Pit Bull,data\dataset\train\Pit Bull\036.jpg,train,Pit Bull,data\dataset\train\Pit Bull\102.jpg,True,True
+6273,6274,0,dhash,train,Pit Bull,data\dataset\train\Pit Bull\064.jpg,train,Pit Bull,data\dataset\train\Pit Bull\065.jpg,True,True
+6275,6276,0,dhash,train,Pit Bull,data\dataset\train\Pit Bull\066.jpg,train,Pit Bull,data\dataset\train\Pit Bull\067.jpg,True,True
+6275,8498,0,dhash,train,Pit Bull,data\dataset\train\Pit Bull\066.jpg,valid,Pit Bull,data\dataset\valid\Pit Bull\03.jpg,False,True
+6276,8498,0,dhash,train,Pit Bull,data\dataset\train\Pit Bull\067.jpg,valid,Pit Bull,data\dataset\valid\Pit Bull\03.jpg,False,True
+6277,8499,0,dhash,train,Pit Bull,data\dataset\train\Pit Bull\068.jpg,valid,Pit Bull,data\dataset\valid\Pit Bull\04.jpg,False,True
+6516,8516,0,dhash,train,Poodle,data\dataset\train\Poodle\028.jpg,valid,Poodle,data\dataset\valid\Poodle\01.jpg,False,True
+6517,8517,0,dhash,train,Poodle,data\dataset\train\Poodle\029.jpg,valid,Poodle,data\dataset\valid\Poodle\02.jpg,False,True
+6520,6529,4,dhash,train,Poodle,data\dataset\train\Poodle\032.jpg,train,Poodle,data\dataset\train\Poodle\041.jpg,True,True
+6520,6546,1,dhash,train,Poodle,data\dataset\train\Poodle\032.jpg,train,Poodle,data\dataset\train\Poodle\058.jpg,True,True
+6520,8520,0,dhash,train,Poodle,data\dataset\train\Poodle\032.jpg,valid,Poodle,data\dataset\valid\Poodle\05.jpg,False,True
+6523,6530,4,dhash,train,Poodle,data\dataset\train\Poodle\035.jpg,train,Poodle,data\dataset\train\Poodle\042.jpg,True,True
+6527,6535,1,dhash,train,Poodle,data\dataset\train\Poodle\039.jpg,train,Poodle,data\dataset\train\Poodle\047.jpg,True,True
+6529,8520,4,dhash,train,Poodle,data\dataset\train\Poodle\041.jpg,valid,Poodle,data\dataset\valid\Poodle\05.jpg,False,True
+6539,6541,2,dhash,train,Poodle,data\dataset\train\Poodle\051.jpg,train,Poodle,data\dataset\train\Poodle\053.jpg,True,True
+6544,6578,2,dhash,train,Poodle,data\dataset\train\Poodle\056.jpg,train,Poodle,data\dataset\train\Poodle\090.jpg,True,True
+6544,8518,1,dhash,train,Poodle,data\dataset\train\Poodle\056.jpg,valid,Poodle,data\dataset\valid\Poodle\03.jpg,False,True
+6546,8520,1,dhash,train,Poodle,data\dataset\train\Poodle\058.jpg,valid,Poodle,data\dataset\valid\Poodle\05.jpg,False,True
+6559,6564,3,dhash,train,Poodle,data\dataset\train\Poodle\071.jpg,train,Poodle,data\dataset\train\Poodle\076.jpg,True,True
+6578,8518,3,dhash,train,Poodle,data\dataset\train\Poodle\090.jpg,valid,Poodle,data\dataset\valid\Poodle\03.jpg,False,True
+6616,6665,1,dhash,train,Pug,data\dataset\train\Pug\011.jpg,train,Pug,data\dataset\train\Pug\060.jpg,True,True
+6769,8539,0,dhash,train,Rhodesian,data\dataset\train\Rhodesian\016.jpg,valid,Rhodesian,data\dataset\valid\Rhodesian\04.jpg,False,True
+6771,6774,0,dhash,train,Rhodesian,data\dataset\train\Rhodesian\018.jpg,train,Rhodesian,data\dataset\train\Rhodesian\021.jpg,True,True
+6793,9242,0,dhash,train,Rhodesian,data\dataset\train\Rhodesian\040.jpg,test,Rhodesian,data\dataset\test\Rhodesian\07.jpg,False,True
+6799,9244,0,dhash,train,Rhodesian,data\dataset\train\Rhodesian\046.jpg,test,Rhodesian,data\dataset\test\Rhodesian\09.jpg,False,True
+6826,9245,0,dhash,train,Rhodesian,data\dataset\train\Rhodesian\073.jpg,test,Rhodesian,data\dataset\test\Rhodesian\10.jpg,False,True
+6856,7845,3,dhash,train,Rhodesian,data\dataset\train\Rhodesian\103.jpg,train,Vizsla,data\dataset\train\Vizsla\59.jpg,True,False
+7044,9256,0,dhash,train,Saint Bernard,data\dataset\train\Saint Bernard\68.jpg,test,Saint Bernard,data\dataset\test\Saint Bernard\01.jpg,False,True
+7171,7209,0,dhash,train,Scotch Terrier,data\dataset\train\Scotch Terrier\001.jpg,train,Scotch Terrier,data\dataset\train\Scotch Terrier\039.jpg,True,True
+7171,7220,0,dhash,train,Scotch Terrier,data\dataset\train\Scotch Terrier\001.jpg,train,Scotch Terrier,data\dataset\train\Scotch Terrier\050.jpg,True,True
+7171,7223,0,dhash,train,Scotch Terrier,data\dataset\train\Scotch Terrier\001.jpg,train,Scotch Terrier,data\dataset\train\Scotch Terrier\053.jpg,True,True
+7173,7213,0,dhash,train,Scotch Terrier,data\dataset\train\Scotch Terrier\003.jpg,train,Scotch Terrier,data\dataset\train\Scotch Terrier\043.jpg,True,True
+7201,7229,3,dhash,train,Scotch Terrier,data\dataset\train\Scotch Terrier\031.jpg,train,Scotch Terrier,data\dataset\train\Scotch Terrier\059.jpg,True,True
+7209,7220,0,dhash,train,Scotch Terrier,data\dataset\train\Scotch Terrier\039.jpg,train,Scotch Terrier,data\dataset\train\Scotch Terrier\050.jpg,True,True
+7209,7223,0,dhash,train,Scotch Terrier,data\dataset\train\Scotch Terrier\039.jpg,train,Scotch Terrier,data\dataset\train\Scotch Terrier\053.jpg,True,True
+7210,8576,0,dhash,train,Scotch Terrier,data\dataset\train\Scotch Terrier\040.jpg,valid,Scotch Terrier,data\dataset\valid\Scotch Terrier\01.jpg,False,True
+7220,7223,0,dhash,train,Scotch Terrier,data\dataset\train\Scotch Terrier\050.jpg,train,Scotch Terrier,data\dataset\train\Scotch Terrier\053.jpg,True,True
+7523,7534,0,dhash,train,Shih-Tzu,data\dataset\train\Shih-Tzu\014.jpg,train,Shih-Tzu,data\dataset\train\Shih-Tzu\025.jpg,True,True
+7523,7705,0,dhash,train,Shih-Tzu,data\dataset\train\Shih-Tzu\014.jpg,train,Shih-Tzu,data\dataset\train\Shih-Tzu\196.jpg,True,True
+7530,7547,0,dhash,train,Shih-Tzu,data\dataset\train\Shih-Tzu\021.jpg,train,Shih-Tzu,data\dataset\train\Shih-Tzu\038.jpg,True,True
+7534,7705,0,dhash,train,Shih-Tzu,data\dataset\train\Shih-Tzu\025.jpg,train,Shih-Tzu,data\dataset\train\Shih-Tzu\196.jpg,True,True
+7540,7688,3,dhash,train,Shih-Tzu,data\dataset\train\Shih-Tzu\031.jpg,train,Shih-Tzu,data\dataset\train\Shih-Tzu\179.jpg,True,True
+7551,7696,3,dhash,train,Shih-Tzu,data\dataset\train\Shih-Tzu\042.jpg,train,Shih-Tzu,data\dataset\train\Shih-Tzu\187.jpg,True,True
+7662,9313,3,dhash,train,Shih-Tzu,data\dataset\train\Shih-Tzu\153.jpg,test,Shih-Tzu,data\dataset\test\Shih-Tzu\08.jpg,False,True
+7706,8613,0,dhash,train,Shih-Tzu,data\dataset\train\Shih-Tzu\197.jpg,valid,Shih-Tzu,data\dataset\valid\Shih-Tzu\08.jpg,False,True
+7787,7841,4,dhash,train,Vizsla,data\dataset\train\Vizsla\01.jpg,train,Vizsla,data\dataset\train\Vizsla\55.jpg,True,True
+7792,7795,3,dhash,train,Vizsla,data\dataset\train\Vizsla\06.jpg,train,Vizsla,data\dataset\train\Vizsla\09.jpg,True,True
+7794,9335,0,dhash,train,Vizsla,data\dataset\train\Vizsla\08.jpg,test,Vizsla,data\dataset\test\Vizsla\10.jpg,False,True
+7799,7826,4,dhash,train,Vizsla,data\dataset\train\Vizsla\13.jpg,train,Vizsla,data\dataset\train\Vizsla\40.jpg,True,True
+7802,7842,3,dhash,train,Vizsla,data\dataset\train\Vizsla\16.jpg,train,Vizsla,data\dataset\train\Vizsla\56.jpg,True,True
+7830,7837,0,dhash,train,Vizsla,data\dataset\train\Vizsla\44.jpg,train,Vizsla,data\dataset\train\Vizsla\51.jpg,True,True
+7831,8628,0,dhash,train,Vizsla,data\dataset\train\Vizsla\45.jpg,valid,Vizsla,data\dataset\valid\Vizsla\03.jpg,False,True
+7831,8635,0,dhash,train,Vizsla,data\dataset\train\Vizsla\45.jpg,valid,Vizsla,data\dataset\valid\Vizsla\10.jpg,False,True
+7840,8627,2,dhash,train,Vizsla,data\dataset\train\Vizsla\54.jpg,valid,Vizsla,data\dataset\valid\Vizsla\02.jpg,False,True
+7853,7858,0,dhash,train,Vizsla,data\dataset\train\Vizsla\67.jpg,train,Vizsla,data\dataset\train\Vizsla\72.jpg,True,True
+7961,8658,1,dhash,valid,African Wild Dog,data\dataset\valid\African Wild Dog\06.jpg,test,African Wild Dog,data\dataset\test\African Wild Dog\03.jpg,False,True
+7963,8664,2,dhash,valid,African Wild Dog,data\dataset\valid\African Wild Dog\08.jpg,test,African Wild Dog,data\dataset\test\African Wild Dog\09.jpg,False,True
+8046,8747,0,dhash,valid,Bichon Frise,data\dataset\valid\Bichon Frise\01.jpg,test,Bichon Frise,data\dataset\test\Bichon Frise\02.jpg,False,True
+8055,8751,1,dhash,valid,Bichon Frise,data\dataset\valid\Bichon Frise\10.jpg,test,Bichon Frise,data\dataset\test\Bichon Frise\06.jpg,False,True
+8147,8155,1,dhash,valid,Bulldog,data\dataset\valid\Bulldog\02.jpg,valid,Bulldog,data\dataset\valid\Bulldog\10.jpg,True,True
+8197,8199,1,dhash,valid,Clumber,data\dataset\valid\Clumber\02.jpg,valid,Clumber,data\dataset\valid\Clumber\04.jpg,True,True
+8287,8987,0,dhash,valid,Doberman,data\dataset\valid\Doberman\02.jpg,test,Doberman,data\dataset\test\Doberman\02.jpg,False,True
+8361,9057,0,dhash,valid,Greyhound,data\dataset\valid\Greyhound\06.jpg,test,Greyhound,data\dataset\test\Greyhound\02.jpg,False,True
+8446,9152,0,dhash,valid,Malinois,data\dataset\valid\Malinois\01.jpg,test,Malinois,data\dataset\test\Malinois\07.jpg,False,True
+8502,9200,1,dhash,valid,Pit Bull,data\dataset\valid\Pit Bull\07.jpg,test,Pit Bull,data\dataset\test\Pit Bull\05.jpg,False,True
+8545,9243,0,dhash,valid,Rhodesian,data\dataset\valid\Rhodesian\10.jpg,test,Rhodesian,data\dataset\test\Rhodesian\08.jpg,False,True
+8628,8635,0,dhash,valid,Vizsla,data\dataset\valid\Vizsla\03.jpg,valid,Vizsla,data\dataset\valid\Vizsla\10.jpg,True,True
+8631,9327,0,dhash,valid,Vizsla,data\dataset\valid\Vizsla\06.jpg,test,Vizsla,data\dataset\test\Vizsla\02.jpg,False,True
+8639,8644,4,dhash,valid,Yorkie,data\dataset\valid\Yorkie\04.jpg,valid,Yorkie,data\dataset\valid\Yorkie\09.jpg,True,True
+8751,8755,4,dhash,test,Bichon Frise,data\dataset\test\Bichon Frise\06.jpg,test,Bichon Frise,data\dataset\test\Bichon Frise\10.jpg,True,True
+8906,8910,0,dhash,test,Cockapoo,data\dataset\test\Cockapoo\01.jpg,test,Cockapoo,data\dataset\test\Cockapoo\05.jpg,True,True
+9067,9075,0,dhash,test,Groenendael,data\dataset\test\Groenendael\02.jpg,test,Groenendael,data\dataset\test\Groenendael\10.jpg,True,True
+9183,9184,0,dhash,test,Newfoundland,data\dataset\test\Newfoundland\08.jpg,test,Newfoundland,data\dataset\test\Newfoundland\09.jpg,True,True
+9183,9185,0,dhash,test,Newfoundland,data\dataset\test\Newfoundland\08.jpg,test,Newfoundland,data\dataset\test\Newfoundland\10.jpg,True,True
+9184,9185,0,dhash,test,Newfoundland,data\dataset\test\Newfoundland\09.jpg,test,Newfoundland,data\dataset\test\Newfoundland\10.jpg,True,True
